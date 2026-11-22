@@ -1,5 +1,4 @@
 package mini;
-import java.util.Random;
 import java.util.Scanner;
 import mini.ArrayModule;
 /**
@@ -9,9 +8,9 @@ import mini.ArrayModule;
  */
 public class Masfor {
     public static void main(String[] args) {
-
+        // args режим
         if (args.length > 0) {
-
+            // Вызов помощи
             if (args[0].equals("help") || args[0].equals("--help" )) {
                 System.out.println("Usage: Masfor.exe number [options] " );
                 System.out.println("number - length of array, programm counts a formula a[n]: sqrt( abs(a1 * a2 * a3 ... * an) ) " );
@@ -19,12 +18,13 @@ public class Masfor {
                 System.exit(0);
                 return;
             }
-
+            // если второй аргумент -r, программа вводит рандомные числа в массив
             if (args[1].equals("-r")) {
 
-
+                // размер массива
                 int n = 0;
 
+                // валидация введенного числа
                 try {
                     n = Integer.parseInt(args[0]);
                 } catch (NumberFormatException e) {
@@ -38,7 +38,7 @@ public class Masfor {
                     System.exit(1);
                     return;
                 }
-
+                //если программа дошла до этого момента, n - intовое число + положительное
                 double[] mas = new double[n];
 
                 mas = ArrayModule.randMas(mas);
