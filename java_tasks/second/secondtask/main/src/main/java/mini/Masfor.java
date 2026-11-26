@@ -60,6 +60,7 @@ public class Masfor {
                System.out.printf("Введите действительное число №%d: ", i);
                mas[i] = sc.nextDouble();
            }
+           sc.close();
 
            double productAnswer = ArrayModule.productMas(mas);
 
